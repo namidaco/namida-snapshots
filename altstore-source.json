@@ -19,12 +19,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "9.0.0",
-          "buildVersion": "261228186",
-          "date": "2026-12-28T19:32:15Z",
-          "localizedDescription": "Beta 9.0.0 (261228186), see the release notes on GitHub.",
-          "downloadURL": "https://github.com/namidaco/namida-snapshots/releases/download/9.0.0-beta%2B261228186/Namida-v9.0.0-beta-ios.ipa",
-          "size": 88690653,
+          "version": "9.1.0",
+          "buildVersion": "270101000",
+          "date": "2026-12-31T20:35:20Z",
+          "localizedDescription": "Beta 9.1.0 (270101000), see the release notes on GitHub.",
+          "downloadURL": "https://github.com/namidaco/namida-snapshots/releases/download/9.1.0-beta%2B270101000/Namida-v9.1.0-beta-ios.ipa",
+          "size": 92969842,
           "minOSVersion": "15.0"
         }
       ],
